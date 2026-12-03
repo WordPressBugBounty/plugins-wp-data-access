@@ -2,9 +2,9 @@
 Plugin URI: https://wpdataaccess.com/
 Contributors: wpdataaccess, peterschulznl, maxxschulz, kimmyx, freemius
 Tags: table builder, data table, datatable, app builder, dashboard
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 5.5.94
+Stable tag: 5.5.95
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -131,6 +131,21 @@ WP Data Access is designed as a **true no-code builder**: everything works out o
 And you're all set! 🚀
 
 == Changelog ==
+
+= 5.5.95 =
+* Released 2026-12-03
+* Added: Detail panel support with horizontal scrollbar
+* Added: Warning to Data Explorer authorization settings
+* Added: Verification if column may be inserted/updated
+* Changed: Admin menu icons for WordPress 7.2
+* Removed: Reference columns from lookup request
+* Fixed: PDF export contains malformed text on mobile devices
+* Fixed: Load query from file not working
+* Fixed: Where clauses validation fails on insert with null values
+* Fixed: Invalid page info with server-side processing
+* Fixed: Substituted values not sanitized
+* Fixed: Cannot unset custom translation
+* Fixed: Insufficient URL escaping
 
 = 5.5.94 =
 * Released 2026-11-19

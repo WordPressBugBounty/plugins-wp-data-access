@@ -1,0 +1,1 @@
+import{j as r}from"./tanstack-1.0.93-Cz5IsaPO.js";import{S as s}from"./Spinner-1.0.93-uNJByyQ-.js";import{B as t}from"./Box-1.0.93-Bkf_K4lS.js";const x=({title:o})=>r.jsx(t,{sx:{padding:"50px"},children:r.jsx(s,{title:o??""})});export{x as F};

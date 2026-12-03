@@ -62,13 +62,14 @@ class WPDA_Add_App_To_Menu {
             }
             if ( is_admin() ) {
 				// Add app to dashboard menu
+                $icon = 'data:image/svg+xml;base64,' . base64_encode( $svg );
 				add_menu_page(
 					$title,
 					$title,
 					WPDA::get_current_user_capability(),
 					$title,
 					null,
-                    'data:image/svg+xml;base64,' . base64_encode( $svg )
+                    $icon
 				);
 
 				add_submenu_page(

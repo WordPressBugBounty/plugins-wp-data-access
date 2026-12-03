@@ -1,0 +1,1 @@
+import{u}from"./hooks-1.0.93-C1oApQtI.js";import{l as e}from"./lib-1.0.93-CU14tTzq.js";const n=r=>{const o=u(m=>{var s;return((s=m.forms[r])==null?void 0:s.columns)??[]});return e.debug("storeColumns",o),o};export{n as u};

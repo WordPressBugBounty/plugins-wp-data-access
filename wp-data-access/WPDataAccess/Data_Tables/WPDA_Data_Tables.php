@@ -416,7 +416,6 @@ class WPDA_Data_Tables {
                 }
                 $i++;
             }
-            WPDA::wpda_log_wp_error( $columns );
             return $columns;
         }
     }

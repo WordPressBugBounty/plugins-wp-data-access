@@ -1,0 +1,1 @@
+import{r as g}from"./redux-1.0.93-tFvyv3hl.js";import{u as a}from"./TableContainer-1.0.93-Co9b2SMj.js";import{l as u}from"./lib-1.0.93-CU14tTzq.js";import"./utils-1.0.93-BSOBgO28.js";const k=(s,n,r,p,l,m,t)=>{const e=a(s),o=g.useMemo(()=>null,[r,e,t]);return u.debug("aggregates",o),o};export{k as u};
